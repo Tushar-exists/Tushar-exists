@@ -20,9 +20,10 @@
 | Project | What it is | Status |
 |---|---|---|
 | **Vachan** | Multilingual outbound voice agent platform (English, Hindi, Hinglish): streaming speech-to-text → LLM → text-to-speech on Sarvam models, with barge-in, compliance checks and an eval harness | 🚧 going public Jan 2027 |
+| **Kavach** | Policy-as-code guard for AI agents: sits between an agent and its LLM, masks Indian personal data (Aadhaar, PAN, phone), blocks prompt injection and jailbreaks in English, Hindi and Hinglish, and cites the regulation clause behind every block. Measured with a multilingual red-team suite. Vachan runs behind it. | 🚧 building in public |
 | **nanoGPT from scratch** | A small GPT built line by line in PyTorch: tokenizer, causal multi-head attention, KV cache | 🚧 Jan 2027 |
-| [**dsa-python**](https://github.com/Tushar-exists/dsa-python) | Pattern-by-pattern DSA in Python, solved without AI, with notes on each pattern | 📈 updated most days |
-| [**ai-engineering-notes**](https://github.com/Tushar-exists/ai-engineering-notes) | My notes on LLMs, RAG, agents, evals and AI system design, written as interview-style answers | 📈 updated most days |
+| [**DSA in Python**](https://github.com/Tushar-exists/Data-Structure-Algorithm--Python) | Pattern-by-pattern DSA in Python, solved without AI, with notes on each pattern | 📈 updated most days |
+| [**AI engineering notes**](https://github.com/Tushar-exists/AI-Engineering---StudyMaterial) | My notes on LLMs, RAG, agents, evals and AI system design, written as interview-style answers | 📈 updated most days |
 
 ### ⭐ Featured
 
@@ -33,7 +34,7 @@ Real-time chat with **semantic search over 100K+ messages** (MiniLM embeddings +
 
 - **Agentic customer-engagement platform.** An LLM audience agent turns plain-English requests into customer segments through tool calling. It only ever sees a field catalogue, and its schema-validated output compiles to parameterised SQL, so **the LLM never writes SQL**. An offline eval harness gates every prompt change.
 - **Real-time AI voice caller** in English and Hindi that handles objections, refuses to take OTPs or card numbers, and live-transfers interested customers, over a custom telephony audio bridge. A built-in simulator runs the full end-to-end test suite at zero API cost.
-- **Conversational BI agent (text-to-SQL).** Re-architected a failing multi-agent design into plan-and-execute with 1–3 LLM calls per query, and took it **from 65% to 100% on a 101-question regression benchmark** through failure analysis.
+- **Conversational BI agent.** Re-architected a multi-agent design that couldn't reliably answer basic questions into a **plan-and-execute pipeline making only 1–3 LLM calls per query**. Added chart generation, data profiling and SQL-semantics modules, plus instant no-LLM answers for common questions. Built the evaluation suite, a **101-question regression benchmark on 471K rows**, and raised it from **66 to 101 correct answers** through systematic failure analysis.
 - **AI hiring platform.** Embedding-based CV screening, sandboxed coding tests and AI interview scoring, with per-feature LLM cost tracking that brought screening to a fraction of a rupee per CV.
 
 ### 🧰 Tech I use
@@ -59,7 +60,17 @@ Real-time chat with **semantic search over 100K+ messages** (MiniLM embeddings +
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Tushar-exists&theme=default&hide_border=true" alt="GitHub streak" height="160">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Tushar-exists&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D">
+    <img src="https://streak-stats.demolab.com?user=Tushar-exists&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub contribution streak" height="165">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Tushar-exists&theme=github-compact&hide_border=true&area=true">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tushar-exists&theme=minimal&hide_border=true&area=true" alt="Contribution activity graph" width="100%">
+  </picture>
 </p>
 
 ---
