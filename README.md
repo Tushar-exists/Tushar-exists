@@ -34,7 +34,7 @@
 
 **Coming in January 2027:** Vachan, a voice agent platform for English, Hindi and Hinglish, and a small GPT written from scratch in PyTorch.
 
-**Also here:** [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Coloruizer)
+**Also here:** [Portfolio](https://tushar-kb-portfolio.vercel.app) · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Coloruizer)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,rust,fastapi,ts,nodejs,nextjs,postgres,redis,docker,azure" alt="Python, PyTorch, Rust, FastAPI, TypeScript, Node.js, Next.js, PostgreSQL, Redis, Docker, Azure">
