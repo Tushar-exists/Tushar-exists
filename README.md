@@ -7,9 +7,17 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/tusharkbhushan"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:tushar.works09@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://tushar-kb-portfolio.vercel.app/"><b>Portfolio</b></a>
+  <a href="mailto:tushar.works09@gmail.com"><b>Email</b></a>
 </p>
+
+## At work
+
+| | |
+|---|---|
+| **Conversational BI agent** | Rebuilt as plan-and-execute with 1–3 LLM calls per question. Went from **66 to 101 correct** on a 101-question benchmark |
+| **Customer engagement platform** | Plain English becomes a customer segment. The LLM never writes SQL |
+| **Voice caller** | English and Hindi. Handles objections, refuses OTPs, hands over live to a person |
+| **AI hiring platform** | CV screening, sandboxed coding tests and interview scoring, with cost tracked per feature |
 
 ## Projects
 
@@ -26,20 +34,7 @@
 
 **Coming in January 2027:** Vachan, a voice agent platform for English, Hindi and Hinglish, and a small GPT written from scratch in PyTorch.
 
-**Also here:** [LinkSwift](https://github.com/Tushar-exists/LinkSwift) · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Study Nudge](https://github.com/Tushar-exists/STUDY-Nudge) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Coloruizer)
-
-## At work
-
-| | |
-|---|---|
-| **Conversational BI agent** | Rebuilt as plan-and-execute with 1–3 LLM calls per question. Went from **66 to 101 correct** on a 101-question benchmark |
-| **Customer engagement platform** | Plain English becomes a customer segment. The LLM never writes SQL |
-| **Voice caller** | English and Hindi. Handles objections, refuses OTPs, hands over live to a person |
-| **AI hiring platform** | CV screening, sandboxed coding tests and interview scoring, with cost tracked per feature |
-
-## Learning in public
-
-[DSA in Python](https://github.com/Tushar-exists/Data-Structure-Algorithm--Python), solved without AI · [AI engineering notes](https://github.com/Tushar-exists/AI-Engineering---StudyMaterial), written from memory
+**Also here:** [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Study Nudge](https://github.com/Tushar-exists/STUDY-Nudge) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Coloruizer)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,rust,fastapi,ts,nodejs,nextjs,postgres,redis,docker,azure" alt="Python, PyTorch, Rust, FastAPI, TypeScript, Node.js, Next.js, PostgreSQL, Redis, Docker, Azure">
