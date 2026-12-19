@@ -13,62 +13,14 @@
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Tushar-exists/daak">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/daak-dark.svg">
-  <img src="assets/daak-light.svg" alt="Daak: an email sending service with its own delivery engine, in Rust" width="100%">
-</picture>
-
-</a></td>
-<td width="50%"><a href="https://github.com/Tushar-exists/Kavach">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kavach-dark.svg">
-  <img src="assets/kavach-light.svg" alt="Kavach: a policy-as-code guard between AI agents and their LLM" width="100%">
-</picture>
-
-</a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Tushar-exists/FaffChat">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/faffchat-dark.svg">
-  <img src="assets/faffchat-light.svg" alt="FaffChat: real-time chat you can search by meaning" width="100%">
-</picture>
-
-</a></td>
-<td width="50%"><a href="https://github.com/Tushar-exists/Minor_Syn">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/minor_syn-dark.svg">
-  <img src="assets/minor_syn-light.svg" alt="Synapse: team chat that finds decisions and action items" width="100%">
-</picture>
-
-</a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Tushar-exists/Kuber">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kuber-dark.svg">
-  <img src="assets/kuber-light.svg" alt="Kuber: personal finance that reads receipts" width="100%">
-</picture>
-
-</a></td>
-<td width="50%"><a href="https://github.com/Tushar-exists/Coursify">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/coursify-dark.svg">
-  <img src="assets/coursify-light.svg" alt="Coursify: YouTube playlists as courses" width="100%">
-</picture>
-
-</a></td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Tushar-exists/daak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/daak-dark.svg"><img src="assets/daak-light.svg" alt="Daak: an email sending service with its own delivery engine, in Rust" width="49%"></picture></a>
+  <a href="https://github.com/Tushar-exists/Kavach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kavach-dark.svg"><img src="assets/kavach-light.svg" alt="Kavach: a policy-as-code guard between AI agents and their LLM" width="49%"></picture></a>
+  <a href="https://github.com/Tushar-exists/FaffChat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/faffchat-dark.svg"><img src="assets/faffchat-light.svg" alt="FaffChat: real-time chat you can search by meaning" width="49%"></picture></a>
+  <a href="https://github.com/Tushar-exists/Minor_Syn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/minor_syn-dark.svg"><img src="assets/minor_syn-light.svg" alt="Synapse: team chat that finds decisions and action items" width="49%"></picture></a>
+  <a href="https://github.com/Tushar-exists/Kuber"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kuber-dark.svg"><img src="assets/kuber-light.svg" alt="Kuber: personal finance that reads receipts" width="49%"></picture></a>
+  <a href="https://github.com/Tushar-exists/Coursify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coursify-dark.svg"><img src="assets/coursify-light.svg" alt="Coursify: YouTube playlists as courses" width="49%"></picture></a>
+</p>
 
 <p align="center"><sub>Daak is pre-launch. Kavach is being built in public.</sub></p>
 
