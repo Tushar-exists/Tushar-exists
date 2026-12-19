@@ -20,7 +20,7 @@
 | Project | What it is | Status |
 |---|---|---|
 | **Vachan** | Multilingual outbound voice agent platform (English, Hindi, Hinglish): streaming speech-to-text → LLM → text-to-speech on Sarvam models, with barge-in, compliance checks and an eval harness | 🚧 going public Jan 2027 |
-| **Kavach** | Policy-as-code guard for AI agents: sits between an agent and its LLM, masks Indian personal data (Aadhaar, PAN, phone), blocks prompt injection and jailbreaks in English, Hindi and Hinglish, and cites the regulation clause behind every block. Measured with a multilingual red-team suite. Vachan runs behind it. | 🚧 building in public |
+| [**Kavach**](https://github.com/Tushar-exists/kavach) | Policy-as-code guard for AI agents: sits between an agent and its LLM, masks Indian personal data (Aadhaar, PAN, phone), blocks prompt injection and jailbreaks in English, Hindi and Hinglish, and cites the regulation clause behind every block. Measured with a multilingual red-team suite. Vachan runs behind it. | 🚧 building in public |
 | **nanoGPT from scratch** | A small GPT built line by line in PyTorch: tokenizer, causal multi-head attention, KV cache | 🚧 Jan 2027 |
 | [**DSA in Python**](https://github.com/Tushar-exists/Data-Structure-Algorithm--Python) | Pattern-by-pattern DSA in Python, solved without AI, with notes on each pattern | 📈 updated most days |
 | [**AI engineering notes**](https://github.com/Tushar-exists/AI-Engineering---StudyMaterial) | My notes on LLMs, RAG, agents, evals and AI system design, written as interview-style answers | 📈 updated most days |
