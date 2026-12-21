@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/tusharkbhushan"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:tushar.works09@gmail.com"><b>Email</b></a>
+  <a href="mailto:tusharkbworks@gmail.com"><b>Email</b></a>
 </p>
 
 ## At work
