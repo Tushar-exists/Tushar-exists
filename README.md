@@ -36,6 +36,14 @@ I ship LLM products end to end: architecture, evals, backend, UI and the client 
 
 <p align="center"><sub>Kavach blocks 85% of 240 unseen attacks in English, Hindi and Hinglish. Daak passes 18 integration suites, including a crash in the middle of sending.</sub></p>
 
+**Live now**
+
+| | |
+|---|---|
+| **[Kavach](https://tushar-exists.github.io/Kavach/)** | AI governance for code and production. Paste a GitHub link and see what would stop its release |
+| **[Anuman](https://tushar-exists.github.io/Anuman/)** | Forecasts Britain's electricity demand every morning, then scores itself against the grid operator |
+| **[Praman](https://tushar-exists.github.io/Praman/)** | Answers questions in English and Hindi by highlighting the proof. Example answers for now |
+
 **Building next:** Vachan, a voice agent platform for English, Hindi and Hinglish.
 
 **Also here:** [Synapse](https://github.com/Tushar-exists/Minor_Syn) · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Text Summarizer](https://github.com/Tushar-exists/Text-Summarizer_PT) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Colorizer)
