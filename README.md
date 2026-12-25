@@ -12,7 +12,7 @@ I ship LLM products end to end: architecture, evals, backend, UI and the client 
 
 <p align="center">
 <a href="https://linkedin.com/in/tusharkbhushan"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="mailto:tusharkbworks@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+<a href="mailto:tusharkb.works@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
 <a href="https://tushar-kb-portfolio.vercel.app"><b>Portfolio</b></a>
 </p>
 
@@ -31,14 +31,14 @@ I ship LLM products end to end: architecture, evals, backend, UI and the client 
 <a href="https://github.com/Tushar-exists/daak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/daak-dark.svg"><img src="assets/daak-light.svg" alt="Daak: an email sending service with its own delivery engine, in Rust" width="49%"></picture></a>
 <a href="https://github.com/Tushar-exists/Kavach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kavach-dark.svg"><img src="assets/kavach-light.svg" alt="Kavach: a policy-as-code guard between AI agents and their LLM" width="49%"></picture></a>
 <a href="https://github.com/Tushar-exists/FaffChat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/faffchat-dark.svg"><img src="assets/faffchat-light.svg" alt="FaffChat: real-time chat you can search by meaning" width="49%"></picture></a>
-<a href="https://github.com/Tushar-exists/Minor_Syn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/minor_syn-dark.svg"><img src="assets/minor_syn-light.svg" alt="Synapse: team chat that finds decisions and action items" width="49%"></picture></a>
+<a href="https://github.com/Tushar-exists/Kuber"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kuber-dark.svg"><img src="assets/kuber-light.svg" alt="Kuber: a finance app that reads receipts and warns you before you overspend" width="49%"></picture></a>
 </p>
 
-<p align="center"><sub>Daak is pre-launch. Kavach is being built in public.</sub></p>
+<p align="center"><sub>Kavach blocks 85% of 240 unseen attacks in English, Hindi and Hinglish. Daak passes 18 integration suites, including a crash in the middle of sending.</sub></p>
 
-**Coming in January 2027:** Vachan, a voice agent platform for English, Hindi and Hinglish, and a small GPT written from scratch in PyTorch.
+**Building next:** Vachan, a voice agent platform for English, Hindi and Hinglish.
 
-**Also here:** [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Text Summarizer](https://github.com/Tushar-exists/Text-Summarizer_PT) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Colorizer)
+**Also here:** [Synapse](https://github.com/Tushar-exists/Minor_Syn) · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Text Summarizer](https://github.com/Tushar-exists/Text-Summarizer_PT) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Colorizer)
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=py,pytorch,rust,fastapi,ts,nodejs,nextjs,postgres,redis,docker,azure" alt="Python, PyTorch, Rust, FastAPI, TypeScript, Node.js, Next.js, PostgreSQL, Redis, Docker, Azure">
