@@ -29,10 +29,10 @@ An email sending service with its own delivery engine, in Rust. Kill it mid-send
 <a href="https://github.com/Tushar-exists/daak"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/daak/blob/main/docs/OVERVIEW.md">Design</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://tushar-exists.github.io/Praman/"><img src="assets/praman.png" alt="Praman: ask a question and see the proof"></a>
+<a href="https://tushar-exists.github.io/Praman/"><img src="assets/praman.png" alt="Praman: an answer, the words that prove it, and a square for every test question"></a>
 <h3>Praman</h3>
-Searches 20,300 passages in English and Hindi, and shows the exact words behind each answer.<br><br>
-<a href="https://tushar-exists.github.io/Praman/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Praman">Code</a>
+RAG as an API that tests itself on your documents. Right 68% of the time it answers, against 41% for basic RAG, because it knows when to stay silent.<br><br>
+<a href="https://tushar-exists.github.io/Praman/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Praman">Code</a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Praman/blob/main/docs/DESIGN.md">Design</a>
 </td>
 </tr>
 </table>
