@@ -1,53 +1,51 @@
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-<img src="assets/hero-light.svg" alt="Tushar Kumar Bhushan, AI engineer. I build AI agents, voice AI and the evals that keep them honest." width="100%">
-</picture>
-</p>
+### I build AI products and take them all the way to real users.
 
-<p align="center">
-<b>AI Engineer @ TransOrg Analytics</b> &nbsp;·&nbsp; Leading TransOrg Engage (team of 6) &nbsp;·&nbsp; DTU ’26<br>
-I ship LLM products end to end: architecture, evals, backend, UI and the client demo.
-</p>
+AI Engineer at **TransOrg Analytics**, leading a team of 6 while still writing the core. Software Engineering, DTU 2026.
 
-<p align="center">
-<a href="https://linkedin.com/in/tusharkbhushan"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="mailto:tusharkb.works@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://tushar-kb-portfolio.vercel.app"><b>Portfolio</b></a>
-</p>
+[LinkedIn](https://linkedin.com/in/tusharkbhushan) &nbsp;·&nbsp; [Email](mailto:tusharkb.works@gmail.com) &nbsp;·&nbsp; [Portfolio](https://tushar-kb-portfolio.vercel.app)
 
-## At work
+<br>
 
-| | |
-|---|---|
-| **TransOrg Engage** | I lead a team of 6 and still build the core. Plain English becomes a customer segment and a campaign on email, SMS and WhatsApp. The LLM never writes SQL |
-| **Voice AI in 7 Indian languages** | Live sales caller for a credit card issuer at ~₹5 a call. Handles objections, refuses OTPs, hands over live to a person |
-| **BI agent: 66 → 101 out of 101** | Rebuilt TransOrg IQ (text-to-SQL) as plan-and-execute, with 1–3 LLM calls per question |
-| **AI hiring platform** | CV screening at ₹0.29 a CV, sandboxed coding tests and interview scoring. Demoed to the client's CEO and CTO |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tushar-exists.github.io/Kavach/"><img src="assets/kavach.png" alt="Kavach console: seven things to fix before a project can ship"></a>
+<h3>Kavach</h3>
+AI governance, from the editor to live traffic. Blocks 85% of 240 unseen attacks in English, Hindi and Hinglish.<br><br>
+<a href="https://tushar-exists.github.io/Kavach/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Kavach">Code</a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Kavach/blob/main/docs/DESIGN.md">Design</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tushar-exists.github.io/Anuman/"><img src="assets/anuman.png" alt="Anuman: tomorrow's electricity demand forecast for Britain"></a>
+<h3>Anuman</h3>
+Forecasts Britain's electricity demand every day, scores itself, and retrains when it slips. 2.9% error against the grid operator's 3.1% in a backtest.<br><br>
+<a href="https://tushar-exists.github.io/Anuman/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Anuman">Code</a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Anuman/blob/main/docs/DESIGN.md">Design</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Tushar-exists/daak"><img src="assets/daak.png" alt="Daak dashboard, with sample data"></a>
+<h3>Daak</h3>
+An email sending service with its own delivery engine, in Rust. Kill it mid-send and every message still arrives. Dashboard shows sample data.<br><br>
+<a href="https://github.com/Tushar-exists/daak"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/daak/blob/main/docs/OVERVIEW.md">Design</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tushar-exists.github.io/Praman/"><img src="assets/praman.png" alt="Praman: ask a question and see the proof"></a>
+<h3>Praman</h3>
+Searches 20,300 passages in English and Hindi, and shows the exact words behind each answer.<br><br>
+<a href="https://tushar-exists.github.io/Praman/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Praman">Code</a>
+</td>
+</tr>
+</table>
 
-## Projects
+### At work
 
-<p align="center">
-<a href="https://github.com/Tushar-exists/daak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/daak-dark.svg"><img src="assets/daak-light.svg" alt="Daak: an email sending service with its own delivery engine, in Rust" width="49%"></picture></a>
-<a href="https://github.com/Tushar-exists/Kavach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kavach-dark.svg"><img src="assets/kavach-light.svg" alt="Kavach: a policy-as-code guard between AI agents and their LLM" width="49%"></picture></a>
-<a href="https://github.com/Tushar-exists/FaffChat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/faffchat-dark.svg"><img src="assets/faffchat-light.svg" alt="FaffChat: real-time chat you can search by meaning" width="49%"></picture></a>
-<a href="https://github.com/Tushar-exists/Kuber"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kuber-dark.svg"><img src="assets/kuber-light.svg" alt="Kuber: a finance app that reads receipts and warns you before you overspend" width="49%"></picture></a>
-</p>
+- **Customer engagement platform.** Plain English becomes a customer segment and a campaign. The LLM never writes SQL.
+- **Voice agent in 7 Indian languages.** Sells credit cards by phone, refuses OTPs and hands over to a person live, at about ₹5 a call.
+- **BI agent.** Rebuilt it as plan-and-execute, going from 66 to 101 correct on a 101-question benchmark I wrote.
+- **AI hiring platform.** Screens a CV for ₹0.29. Demoed to the client's CEO and CTO.
 
-<p align="center"><sub>Kavach blocks 85% of 240 unseen attacks in English, Hindi and Hinglish. Daak passes 18 integration suites, including a crash in the middle of sending.</sub></p>
+### Tools
 
-**Live now**
+Python, PyTorch, LangGraph, FastAPI, Rust, TypeScript, React, PostgreSQL, Redis, Docker, Azure
 
-| | |
-|---|---|
-| **[Kavach](https://tushar-exists.github.io/Kavach/)** | AI governance for code and production. Paste a GitHub link and see what would stop its release |
-| **[Anuman](https://tushar-exists.github.io/Anuman/)** | Forecasts Britain's electricity demand every morning, then scores itself against the grid operator |
-| **[Praman](https://tushar-exists.github.io/Praman/)** | Answers questions in English and Hindi by highlighting the proof. Example answers for now |
-
-**Building next:** Vachan, a voice agent platform for English, Hindi and Hinglish.
-
-**Also here:** [Synapse](https://github.com/Tushar-exists/Minor_Syn) · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit) · [Text Summarizer](https://github.com/Tushar-exists/Text-Summarizer_PT) · [Smart Notes](https://github.com/Tushar-exists/Pocket-Class) · [Cache Simulator](https://github.com/Tushar-exists/Cache-Simulator) · [Image Colorizer](https://github.com/Tushar-exists/Image-Colorizer)
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=py,pytorch,rust,fastapi,ts,nodejs,nextjs,postgres,redis,docker,azure" alt="Python, PyTorch, Rust, FastAPI, TypeScript, Node.js, Next.js, PostgreSQL, Redis, Docker, Azure">
-</p>
+<sub>Earlier work: [Synapse](https://github.com/Tushar-exists/Minor_Syn), team chat that finds decisions · [FaffChat](https://github.com/Tushar-exists/FaffChat), search by meaning · [Kuber](https://github.com/Tushar-exists/Kuber), finance app that reads receipts · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit), 22 languages on local models</sub>
