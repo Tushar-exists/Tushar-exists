@@ -11,7 +11,7 @@ AI Engineer at **TransOrg Analytics**, leading a team of 6 while still writing t
 <td width="50%" valign="top">
 <a href="https://tushar-exists.github.io/Kavach/"><img src="assets/kavach.png" alt="Kavach: an email tricks an agent into sending an Aadhaar number, and Kavach holds the call"></a>
 <h3>Kavach</h3>
-Decides what an AI agent may do. Stopped 583 of 609 attacks on AgentDojo, a public test, even when the model was fully fooled.<br><br>
+Decides what an AI agent may do. Its rules stop 583 of 609 tool attacks in AgentDojo, a public test that here assumes the model is fully fooled.<br><br>
 <a href="https://tushar-exists.github.io/Kavach/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Kavach">Code</a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Kavach/blob/main/docs/DESIGN.md">Design</a>
 </td>
 <td width="50%" valign="top">
