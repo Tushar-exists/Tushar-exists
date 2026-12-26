@@ -46,4 +46,4 @@ RAG as an API that tests itself on your documents. Right 68% of the time it answ
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Tools: Python, PyTorch, LangGraph, FastAPI, Rust, TypeScript, React, PostgreSQL, Redis, Docker, Azure" width="100%"></picture>
 
-<sub>Earlier work: [Synapse](https://github.com/Tushar-exists/Minor_Syn), team chat that finds decisions · [FaffChat](https://github.com/Tushar-exists/FaffChat), search by meaning · [Kuber](https://github.com/Tushar-exists/Kuber), finance app that reads receipts · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit), 22 languages on local models</sub>
+<sub>Earlier work: [Synapse](https://github.com/Tushar-exists/Synapse-Chat), team chat that finds decisions · [FaffChat](https://github.com/Tushar-exists/FaffChat), search by meaning · [Kuber](https://github.com/Tushar-exists/Kuber), finance app that reads receipts · [NLP Toolkit](https://github.com/Tushar-exists/NLP-Toolkit), 22 languages on local models</sub>
