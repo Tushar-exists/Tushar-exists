@@ -1,4 +1,4 @@
-### I build AI products and take them all the way to real users.
+### I build AI products end to end, from the first idea to the live demo.
 
 AI Engineer at **TransOrg Analytics**, leading a team of 6 while still writing the core. Software Engineering, DTU 2026.
 
