@@ -9,9 +9,9 @@ AI Engineer at **TransOrg Analytics**, leading a team of 6 while still writing t
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://tushar-exists.github.io/Kavach/"><img src="assets/kavach.png" alt="Kavach console: seven things to fix before a project can ship"></a>
+<a href="https://tushar-exists.github.io/Kavach/"><img src="assets/kavach.png" alt="Kavach: an email tricks an agent into sending an Aadhaar number, and Kavach holds the call"></a>
 <h3>Kavach</h3>
-AI governance, from the editor to live traffic. Blocks 85% of 240 unseen attacks in English, Hindi and Hinglish.<br><br>
+Decides what an AI agent may do. Stopped 583 of 609 attacks on AgentDojo, a public test, even when the model was fully fooled.<br><br>
 <a href="https://tushar-exists.github.io/Kavach/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Kavach">Code</a> &nbsp;·&nbsp; <a href="https://github.com/Tushar-exists/Kavach/blob/main/docs/DESIGN.md">Design</a>
 </td>
 <td width="50%" valign="top">
